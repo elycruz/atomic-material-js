@@ -74,7 +74,7 @@
     "@atomic/ui": "workspace:^",
     "@atomic/ui-react": "workspace:^",
     "lit": "^3.3.2",
-    "next": "^16.1.5",
+    "next": "^16.4.5",
     "react": "^19.2.3",
     "react-dom": "^19.2.3"
   },
